@@ -12,13 +12,19 @@
 		"publish": true
 	},
 	"dependencies": {
+		"axios": "^1.7.0",
+		"dompurify": "^2.4.0",
 		"hono": "4.11.1",
+		"marked": "^5.1.1",
 		"react": "19.2.1",
-		"react-dom": "19.2.1"
+		"react-dom": "19.2.1",
+		"zustand": "^4.4.0"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "1.15.3",
 		"@eslint/js": "9.39.1",
+		"@types/dompurify": "^3.0.5",
+		"@types/marked": "^5.0.2",
 		"@types/node": "24.10.1",
 		"@types/react": "19.2.7",
 		"@types/react-dom": "19.2.3",
